@@ -1,0 +1,549 @@
+{
+  "version": 1,
+  "problems": {
+    "codeforces:4A": {
+      "platform": "codeforces",
+      "id": "4A",
+      "name": "Watermelon",
+      "url": "https://codeforces.com/problemset/problem/4/A",
+      "difficulty": 800,
+      "topics": [
+        "Brute Force",
+        "Math"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/4A - Watermelon.cpp"
+      },
+      "codeHash": {
+        "cpp": "0c71696c"
+      },
+      "firstSolved": "2024-08-16",
+      "lastSolved": "2024-08-16",
+      "lastSolvedAt": "2024-08-16T09:33:25.000Z"
+    },
+    "codeforces:1999C": {
+      "platform": "codeforces",
+      "id": "1999C",
+      "name": "Showering",
+      "url": "https://codeforces.com/problemset/problem/1999/C",
+      "difficulty": 800,
+      "topics": [
+        "Greedy",
+        "Implementation"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1999C - Showering.cpp"
+      },
+      "codeHash": {
+        "cpp": "077eead1"
+      },
+      "firstSolved": "2024-08-17",
+      "lastSolved": "2024-08-17",
+      "lastSolvedAt": "2024-08-17T11:54:06.000Z"
+    },
+    "codeforces:1030A": {
+      "platform": "codeforces",
+      "id": "1030A",
+      "name": "In Search of an Easy Problem",
+      "url": "https://codeforces.com/problemset/problem/1030/A",
+      "difficulty": 800,
+      "topics": [
+        "Implementation"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1030A - In Search of an Easy Problem.cpp"
+      },
+      "codeHash": {
+        "cpp": "2fb795ea"
+      },
+      "firstSolved": "2024-09-06",
+      "lastSolved": "2024-09-06",
+      "lastSolvedAt": "2024-09-06T10:18:45.000Z"
+    },
+    "codeforces:59A": {
+      "platform": "codeforces",
+      "id": "59A",
+      "name": "Word",
+      "url": "https://codeforces.com/problemset/problem/59/A",
+      "difficulty": 800,
+      "topics": [
+        "Implementation",
+        "String"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/59A - Word.cpp"
+      },
+      "codeHash": {
+        "cpp": "f7ba8a39"
+      },
+      "firstSolved": "2024-09-10",
+      "lastSolved": "2024-09-10",
+      "lastSolvedAt": "2024-09-09T23:08:53.000Z"
+    },
+    "codeforces:266B": {
+      "platform": "codeforces",
+      "id": "266B",
+      "name": "Queue at the School",
+      "url": "https://codeforces.com/problemset/problem/266/B",
+      "difficulty": 800,
+      "topics": [
+        "Constructive Algorithms",
+        "Graph Matchings",
+        "Implementation",
+        "Shortest Path"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/266B - Queue at the School.cpp"
+      },
+      "codeHash": {
+        "cpp": "96a39757"
+      },
+      "firstSolved": "2024-09-17",
+      "lastSolved": "2024-09-17",
+      "lastSolvedAt": "2024-09-17T17:22:57.000Z"
+    },
+    "codeforces:1367B": {
+      "platform": "codeforces",
+      "id": "1367B",
+      "name": "Even Array",
+      "url": "https://codeforces.com/problemset/problem/1367/B",
+      "difficulty": 800,
+      "topics": [
+        "Greedy",
+        "Math"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1367B - Even Array.cpp"
+      },
+      "codeHash": {
+        "cpp": "60290971"
+      },
+      "firstSolved": "2024-09-18",
+      "lastSolved": "2024-09-18",
+      "lastSolvedAt": "2024-09-18T17:18:31.000Z"
+    },
+    "codeforces:271A": {
+      "platform": "codeforces",
+      "id": "271A",
+      "name": "Beautiful Year",
+      "url": "https://codeforces.com/problemset/problem/271/A",
+      "difficulty": 800,
+      "topics": [
+        "Brute Force"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/271A - Beautiful Year.cpp"
+      },
+      "codeHash": {
+        "cpp": "0fe9f9e2"
+      },
+      "firstSolved": "2024-10-30",
+      "lastSolved": "2024-10-30",
+      "lastSolvedAt": "2024-10-30T12:05:49.000Z"
+    },
+    "codeforces:630A": {
+      "platform": "codeforces",
+      "id": "630A",
+      "name": "Again Twenty Five!",
+      "url": "https://codeforces.com/problemset/problem/630/A",
+      "difficulty": 800,
+      "topics": [
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/630A - Again Twenty Five!.cpp"
+      },
+      "codeHash": {
+        "cpp": "ef74ec95"
+      },
+      "firstSolved": "2024-10-30",
+      "lastSolved": "2024-10-30",
+      "lastSolvedAt": "2024-10-30T12:11:08.000Z"
+    },
+    "codeforces:1714A": {
+      "platform": "codeforces",
+      "id": "1714A",
+      "name": "Everyone Loves to Sleep",
+      "url": "https://codeforces.com/problemset/problem/1714/A",
+      "difficulty": 900,
+      "topics": [
+        "Implementation",
+        "Math"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1714A - Everyone Loves to Sleep.cpp"
+      },
+      "codeHash": {
+        "cpp": "b6eefc05"
+      },
+      "firstSolved": "2024-11-12",
+      "lastSolved": "2024-11-12",
+      "lastSolvedAt": "2024-11-12T14:15:53.000Z"
+    },
+    "codeforces:1705B": {
+      "platform": "codeforces",
+      "id": "1705B",
+      "name": "Mark the Dust Sweeper",
+      "url": "https://codeforces.com/problemset/problem/1705/B",
+      "difficulty": 900,
+      "topics": [
+        "Constructive Algorithms",
+        "Greedy",
+        "Implementation"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1705B - Mark the Dust Sweeper.cpp"
+      },
+      "codeHash": {
+        "cpp": "4620c398"
+      },
+      "firstSolved": "2025-03-25",
+      "lastSolved": "2025-03-25",
+      "lastSolvedAt": "2025-03-25T09:21:34.000Z"
+    },
+    "codeforces:1405B": {
+      "platform": "codeforces",
+      "id": "1405B",
+      "name": "Array Cancellation",
+      "url": "https://codeforces.com/problemset/problem/1405/B",
+      "difficulty": 1000,
+      "topics": [
+        "Constructive Algorithms",
+        "Implementation"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1405B - Array Cancellation.cpp"
+      },
+      "codeHash": {
+        "cpp": "5bbb88eb"
+      },
+      "firstSolved": "2025-03-25",
+      "lastSolved": "2025-03-25",
+      "lastSolvedAt": "2025-03-25T13:53:40.000Z"
+    },
+    "codeforces:2091A": {
+      "platform": "codeforces",
+      "id": "2091A",
+      "name": "Olympiad Date",
+      "url": "https://codeforces.com/problemset/problem/2091/A",
+      "difficulty": 800,
+      "topics": [
+        "Greedy",
+        "String"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/2091A - Olympiad Date.cpp"
+      },
+      "codeHash": {
+        "cpp": "b941bd89"
+      },
+      "firstSolved": "2025-03-25",
+      "lastSolved": "2025-03-25",
+      "lastSolvedAt": "2025-03-25T14:57:22.000Z"
+    },
+    "codeforces:758A": {
+      "platform": "codeforces",
+      "id": "758A",
+      "name": "Holiday Of Equality",
+      "url": "https://codeforces.com/problemset/problem/758/A",
+      "difficulty": 800,
+      "topics": [
+        "Implementation",
+        "Math"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/758A - Holiday Of Equality.cpp"
+      },
+      "codeHash": {
+        "cpp": "8b8c2194"
+      },
+      "firstSolved": "2025-03-28",
+      "lastSolved": "2025-03-28",
+      "lastSolvedAt": "2025-03-28T11:48:39.000Z"
+    },
+    "codeforces:1269A": {
+      "platform": "codeforces",
+      "id": "1269A",
+      "name": "Equation",
+      "url": "https://codeforces.com/problemset/problem/1269/A",
+      "difficulty": 800,
+      "topics": [
+        "Brute Force",
+        "Math"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1269A - Equation.cpp"
+      },
+      "codeHash": {
+        "cpp": "3f8db06c"
+      },
+      "firstSolved": "2025-03-29",
+      "lastSolved": "2025-03-29",
+      "lastSolvedAt": "2025-03-29T05:32:05.000Z"
+    },
+    "codeforces:122A": {
+      "platform": "codeforces",
+      "id": "122A",
+      "name": "Lucky Division",
+      "url": "https://codeforces.com/problemset/problem/122/A",
+      "difficulty": 1000,
+      "topics": [
+        "Brute Force",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/122A - Lucky Division.cpp"
+      },
+      "codeHash": {
+        "cpp": "16c37e95"
+      },
+      "firstSolved": "2025-06-04",
+      "lastSolved": "2025-06-04",
+      "lastSolvedAt": "2025-06-04T05:08:23.000Z"
+    },
+    "codeforces:1370A": {
+      "platform": "codeforces",
+      "id": "1370A",
+      "name": "Maximum GCD",
+      "url": "https://codeforces.com/problemset/problem/1370/A",
+      "difficulty": 800,
+      "topics": [
+        "Greedy",
+        "Implementation",
+        "Math",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1370A - Maximum GCD.cpp"
+      },
+      "codeHash": {
+        "cpp": "4c6f5d2c"
+      },
+      "firstSolved": "2025-09-11",
+      "lastSolved": "2025-09-11",
+      "lastSolvedAt": "2025-09-11T11:55:22.000Z"
+    },
+    "codeforces:1475A": {
+      "platform": "codeforces",
+      "id": "1475A",
+      "name": "Odd Divisor",
+      "url": "https://codeforces.com/problemset/problem/1475/A",
+      "difficulty": 900,
+      "topics": [
+        "Math",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1475A - Odd Divisor.cpp"
+      },
+      "codeHash": {
+        "cpp": "d3cdfe5b"
+      },
+      "firstSolved": "2025-09-11",
+      "lastSolved": "2025-09-11",
+      "lastSolvedAt": "2025-09-11T12:27:57.000Z"
+    },
+    "codeforces:1762A": {
+      "platform": "codeforces",
+      "id": "1762A",
+      "name": "Divide and Conquer",
+      "url": "https://codeforces.com/problemset/problem/1762/A",
+      "difficulty": 800,
+      "topics": [
+        "Greedy",
+        "Math",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1762A - Divide and Conquer.cpp"
+      },
+      "codeHash": {
+        "cpp": "35d0743a"
+      },
+      "firstSolved": "2025-09-12",
+      "lastSolved": "2025-09-12",
+      "lastSolvedAt": "2025-09-12T14:39:01.000Z"
+    },
+    "codeforces:17A": {
+      "platform": "codeforces",
+      "id": "17A",
+      "name": "Noldbach problem",
+      "url": "https://codeforces.com/problemset/problem/17/A",
+      "difficulty": 1000,
+      "topics": [
+        "Brute Force",
+        "Math",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/17A - Noldbach problem.cpp"
+      },
+      "codeHash": {
+        "cpp": "e44e277e"
+      },
+      "firstSolved": "2025-12-31",
+      "lastSolved": "2025-12-31",
+      "lastSolvedAt": "2025-12-31T11:00:20.000Z"
+    },
+    "codeforces:1617B": {
+      "platform": "codeforces",
+      "id": "1617B",
+      "name": "GCD Problem",
+      "url": "https://codeforces.com/problemset/problem/1617/B",
+      "difficulty": 900,
+      "topics": [
+        "Brute Force",
+        "Constructive Algorithms",
+        "Math",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1617B - GCD Problem.cpp"
+      },
+      "codeHash": {
+        "cpp": "47ee9568"
+      },
+      "firstSolved": "2025-12-31",
+      "lastSolved": "2025-12-31",
+      "lastSolvedAt": "2025-12-31T11:47:25.000Z"
+    },
+    "codeforces:660A": {
+      "platform": "codeforces",
+      "id": "660A",
+      "name": "Co-prime Array",
+      "url": "https://codeforces.com/problemset/problem/660/A",
+      "difficulty": 1200,
+      "topics": [
+        "Greedy",
+        "Implementation",
+        "Math",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/660A - Co-prime Array.cpp"
+      },
+      "codeHash": {
+        "cpp": "0f9b4228"
+      },
+      "firstSolved": "2026-01-01",
+      "lastSolved": "2026-01-01",
+      "lastSolvedAt": "2026-01-01T10:00:36.000Z"
+    },
+    "codeforces:1328A": {
+      "platform": "codeforces",
+      "id": "1328A",
+      "name": "Divisibility Problem",
+      "url": "https://codeforces.com/problemset/problem/1328/A",
+      "difficulty": 800,
+      "topics": [
+        "Math"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1328A - Divisibility Problem.cpp"
+      },
+      "codeHash": {
+        "cpp": "3cec4d73"
+      },
+      "firstSolved": "2026-01-01",
+      "lastSolved": "2026-01-01",
+      "lastSolvedAt": "2026-01-01T15:19:08.000Z"
+    },
+    "codeforces:1549A": {
+      "platform": "codeforces",
+      "id": "1549A",
+      "name": "Gregor and Cryptography",
+      "url": "https://codeforces.com/problemset/problem/1549/A",
+      "difficulty": 800,
+      "topics": [
+        "Math",
+        "Number Theory"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1549A - Gregor and Cryptography.cpp"
+      },
+      "codeHash": {
+        "cpp": "6570648a"
+      },
+      "firstSolved": "2026-01-02",
+      "lastSolved": "2026-01-02",
+      "lastSolvedAt": "2026-01-02T08:10:09.000Z"
+    },
+    "codeforces:1472D": {
+      "platform": "codeforces",
+      "id": "1472D",
+      "name": "Even-Odd Game",
+      "url": "https://codeforces.com/problemset/problem/1472/D",
+      "difficulty": 1200,
+      "topics": [
+        "Dynamic Programming",
+        "Game Theory",
+        "Greedy",
+        "Sorting"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1472D - Even-Odd Game.cpp"
+      },
+      "codeHash": {
+        "cpp": "aae9b2b8"
+      },
+      "firstSolved": "2026-01-03",
+      "lastSolved": "2026-01-03",
+      "lastSolvedAt": "2026-01-03T12:25:18.000Z"
+    },
+    "codeforces:1676B": {
+      "platform": "codeforces",
+      "id": "1676B",
+      "name": "Equal Candies",
+      "url": "https://codeforces.com/problemset/problem/1676/B",
+      "difficulty": 800,
+      "topics": [
+        "Greedy",
+        "Math",
+        "Sorting"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/1676B - Equal Candies.cpp"
+      },
+      "codeHash": {
+        "cpp": "2b2ae0c0"
+      },
+      "firstSolved": "2026-01-04",
+      "lastSolved": "2026-01-04",
+      "lastSolvedAt": "2026-01-04T08:34:30.000Z"
+    }
+  },
+  "generatedFiles": [
+    "All Problems/By Platform/Codeforces.md",
+    "All Problems/By Topic/Brute Force.md",
+    "All Problems/By Topic/Constructive Algorithms.md",
+    "All Problems/By Topic/Dynamic Programming.md",
+    "All Problems/By Topic/Game Theory.md",
+    "All Problems/By Topic/Graph Matchings.md",
+    "All Problems/By Topic/Greedy.md",
+    "All Problems/By Topic/Implementation.md",
+    "All Problems/By Topic/Math.md",
+    "All Problems/By Topic/Number Theory.md",
+    "All Problems/By Topic/Shortest Path.md",
+    "All Problems/By Topic/Sorting.md",
+    "All Problems/By Topic/String.md",
+    "All Problems/README.md",
+    "Platforms/Codeforces/By Rating/0800.md",
+    "Platforms/Codeforces/By Rating/0900.md",
+    "Platforms/Codeforces/By Rating/1000.md",
+    "Platforms/Codeforces/By Rating/1200.md",
+    "Platforms/Codeforces/By Topic/Brute Force.md",
+    "Platforms/Codeforces/By Topic/Constructive Algorithms.md",
+    "Platforms/Codeforces/By Topic/Dynamic Programming.md",
+    "Platforms/Codeforces/By Topic/Game Theory.md",
+    "Platforms/Codeforces/By Topic/Graph Matchings.md",
+    "Platforms/Codeforces/By Topic/Greedy.md",
+    "Platforms/Codeforces/By Topic/Implementation.md",
+    "Platforms/Codeforces/By Topic/Math.md",
+    "Platforms/Codeforces/By Topic/Number Theory.md",
+    "Platforms/Codeforces/By Topic/Shortest Path.md",
+    "Platforms/Codeforces/By Topic/Sorting.md",
+    "Platforms/Codeforces/By Topic/String.md",
+    "Platforms/Codeforces/README.md",
+    "README.md"
+  ]
+}
