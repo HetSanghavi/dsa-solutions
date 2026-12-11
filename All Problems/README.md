@@ -1,12 +1,12 @@
 # All Problems
 
-50 solved across 1 platform
+51 solved across 1 platform
 
 ## By Platform
 
 | Platform | Solved |
 |---|--:|
-| [Codeforces](../All%20Problems/By%20Platform/Codeforces.md) | 50 |
+| [Codeforces](../All%20Problems/By%20Platform/Codeforces.md) | 51 |
 
 ## By Topic
 
@@ -21,9 +21,9 @@
 | [Graph Matchings](../All%20Problems/By%20Topic/Graph%20Matchings.md) | 1 |
 | [Greedy](../All%20Problems/By%20Topic/Greedy.md) | 20 |
 | [Hashing](../All%20Problems/By%20Topic/Hashing.md) | 1 |
-| [Implementation](../All%20Problems/By%20Topic/Implementation.md) | 16 |
+| [Implementation](../All%20Problems/By%20Topic/Implementation.md) | 17 |
 | [Math](../All%20Problems/By%20Topic/Math.md) | 22 |
 | [Number Theory](../All%20Problems/By%20Topic/Number%20Theory.md) | 11 |
 | [Shortest Path](../All%20Problems/By%20Topic/Shortest%20Path.md) | 1 |
-| [Sorting](../All%20Problems/By%20Topic/Sorting.md) | 9 |
-| [String](../All%20Problems/By%20Topic/String.md) | 5 |
+| [Sorting](../All%20Problems/By%20Topic/Sorting.md) | 10 |
+| [String](../All%20Problems/By%20Topic/String.md) | 6 |

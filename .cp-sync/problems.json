@@ -1010,6 +1010,27 @@
       "firstSolved": "2026-01-23",
       "lastSolved": "2026-01-23",
       "lastSolvedAt": "2026-01-23T15:09:16.000Z"
+    },
+    "codeforces:2278A": {
+      "platform": "codeforces",
+      "id": "2278A",
+      "name": "Fraction and Six",
+      "url": "https://codeforces.com/problemset/problem/2278/A",
+      "difficulty": 800,
+      "topics": [
+        "Implementation",
+        "Sorting",
+        "String"
+      ],
+      "solutions": {
+        "cpp": "Solutions/Codeforces/2278A - Fraction and Six.cpp"
+      },
+      "codeHash": {
+        "cpp": "b8ccaea9"
+      },
+      "firstSolved": "2026-12-11",
+      "lastSolved": "2026-12-11",
+      "lastSolvedAt": "2026-12-11T14:30:16.675Z"
     }
   },
   "generatedFiles": [

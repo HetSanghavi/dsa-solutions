@@ -1,12 +1,12 @@
 # Codeforces
 
-50 solved
+51 solved
 
 ## By Rating
 
 | Rating | Solved |
 |---|--:|
-| [0800](../../Platforms/Codeforces/By%20Rating/0800.md) | 29 |
+| [0800](../../Platforms/Codeforces/By%20Rating/0800.md) | 30 |
 | [0900](../../Platforms/Codeforces/By%20Rating/0900.md) | 8 |
 | [1000](../../Platforms/Codeforces/By%20Rating/1000.md) | 5 |
 | [1100](../../Platforms/Codeforces/By%20Rating/1100.md) | 1 |
@@ -26,9 +26,9 @@
 | [Graph Matchings](../../Platforms/Codeforces/By%20Topic/Graph%20Matchings.md) | 1 |
 | [Greedy](../../Platforms/Codeforces/By%20Topic/Greedy.md) | 20 |
 | [Hashing](../../Platforms/Codeforces/By%20Topic/Hashing.md) | 1 |
-| [Implementation](../../Platforms/Codeforces/By%20Topic/Implementation.md) | 16 |
+| [Implementation](../../Platforms/Codeforces/By%20Topic/Implementation.md) | 17 |
 | [Math](../../Platforms/Codeforces/By%20Topic/Math.md) | 22 |
 | [Number Theory](../../Platforms/Codeforces/By%20Topic/Number%20Theory.md) | 11 |
 | [Shortest Path](../../Platforms/Codeforces/By%20Topic/Shortest%20Path.md) | 1 |
-| [Sorting](../../Platforms/Codeforces/By%20Topic/Sorting.md) | 9 |
-| [String](../../Platforms/Codeforces/By%20Topic/String.md) | 5 |
+| [Sorting](../../Platforms/Codeforces/By%20Topic/Sorting.md) | 10 |
+| [String](../../Platforms/Codeforces/By%20Topic/String.md) | 6 |

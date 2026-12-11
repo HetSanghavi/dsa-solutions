@@ -1,6 +1,6 @@
 # All problems — Codeforces
 
-50 problems
+51 problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
@@ -33,24 +33,25 @@
 | 27 | [2185B - Prefix Max](https://codeforces.com/problemset/problem/2185/B) | 800 | Greedy | [cpp](../../Solutions/Codeforces/2185B%20-%20Prefix%20Max.cpp) | 2026-01-18 |
 | 28 | [2189A - Table with Numbers](https://codeforces.com/problemset/problem/2189/A) | 800 | Greedy, Implementation | [cpp](../../Solutions/Codeforces/2189A%20-%20Table%20with%20Numbers.cpp) | 2026-01-23 |
 | 29 | [2191A - Array Coloring](https://codeforces.com/problemset/problem/2191/A) | 800 | Constructive Algorithms | [cpp](../../Solutions/Codeforces/2191A%20-%20Array%20Coloring.cpp) | 2026-01-17 |
-| 30 | [405A - Gravity Flip](https://codeforces.com/problemset/problem/405/A) | 900 | Greedy, Implementation, Sorting | [cpp](../../Solutions/Codeforces/405A%20-%20Gravity%20Flip.cpp) | 2026-01-04 |
-| 31 | [1420A - Cubes Sorting](https://codeforces.com/problemset/problem/1420/A) | 900 | Math, Sorting | [cpp](../../Solutions/Codeforces/1420A%20-%20Cubes%20Sorting.cpp) | 2026-01-04 |
-| 32 | [1475A - Odd Divisor](https://codeforces.com/problemset/problem/1475/A) | 900 | Math, Number Theory | [cpp](../../Solutions/Codeforces/1475A%20-%20Odd%20Divisor.cpp) | 2025-09-11 |
-| 33 | [1617B - GCD Problem](https://codeforces.com/problemset/problem/1617/B) | 900 | Brute Force, Constructive Algorithms, Math, Number Theory | [cpp](../../Solutions/Codeforces/1617B%20-%20GCD%20Problem.cpp) | 2025-12-31 |
-| 34 | [1705B - Mark the Dust Sweeper](https://codeforces.com/problemset/problem/1705/B) | 900 | Constructive Algorithms, Greedy, Implementation | [cpp](../../Solutions/Codeforces/1705B%20-%20Mark%20the%20Dust%20Sweeper.cpp) | 2025-03-25 |
-| 35 | [1714A - Everyone Loves to Sleep](https://codeforces.com/problemset/problem/1714/A) | 900 | Implementation, Math | [cpp](../../Solutions/Codeforces/1714A%20-%20Everyone%20Loves%20to%20Sleep.cpp) | 2024-11-12 |
-| 36 | [2169A - Alice and Bob](https://codeforces.com/problemset/problem/2169/A) | 900 | Greedy, Implementation | [cpp](../../Solutions/Codeforces/2169A%20-%20Alice%20and%20Bob.cpp) | 2026-01-22 |
-| 37 | [2171B - Yuu Koito and Minimum Absolute Sum](https://codeforces.com/problemset/problem/2171/B) | 900 | Math | [cpp](../../Solutions/Codeforces/2171B%20-%20Yuu%20Koito%20and%20Minimum%20Absolute%20Sum.cpp) | 2026-01-22 |
-| 38 | [17A - Noldbach problem](https://codeforces.com/problemset/problem/17/A) | 1000 | Brute Force, Math, Number Theory | [cpp](../../Solutions/Codeforces/17A%20-%20Noldbach%20problem.cpp) | 2025-12-31 |
-| 39 | [118A - String Task](https://codeforces.com/problemset/problem/118/A) | 1000 | Implementation, String | [cpp](../../Solutions/Codeforces/118A%20-%20String%20Task.cpp) | 2026-01-12 |
-| 40 | [122A - Lucky Division](https://codeforces.com/problemset/problem/122/A) | 1000 | Brute Force, Number Theory | [cpp](../../Solutions/Codeforces/122A%20-%20Lucky%20Division.cpp) | 2025-06-04 |
-| 41 | [1174A - Ehab Fails to Be Thanos](https://codeforces.com/problemset/problem/1174/A) | 1000 | Constructive Algorithms, Greedy, Sorting | [cpp](../../Solutions/Codeforces/1174A%20-%20Ehab%20Fails%20to%20Be%20Thanos.cpp) | 2026-01-04 |
-| 42 | [1405B - Array Cancellation](https://codeforces.com/problemset/problem/1405/B) | 1000 | Constructive Algorithms, Implementation | [cpp](../../Solutions/Codeforces/1405B%20-%20Array%20Cancellation.cpp) | 2025-03-25 |
-| 43 | [2184B - Hourglass](https://codeforces.com/problemset/problem/2184/B) | 1100 | Math | [cpp](../../Solutions/Codeforces/2184B%20-%20Hourglass.cpp) | 2026-01-12 |
-| 44 | [637B - Chat Order](https://codeforces.com/problemset/problem/637/B) | 1200 | Binary Search, Constructive Algorithms, Data Structures, Sorting | [cpp](../../Solutions/Codeforces/637B%20-%20Chat%20Order.cpp) | 2026-01-09 |
-| 45 | [660A - Co-prime Array](https://codeforces.com/problemset/problem/660/A) | 1200 | Greedy, Implementation, Math, Number Theory | [cpp](../../Solutions/Codeforces/660A%20-%20Co-prime%20Array.cpp) | 2026-01-01 |
-| 46 | [903C - Boxes Packing](https://codeforces.com/problemset/problem/903/C) | 1200 | Greedy | [cpp](../../Solutions/Codeforces/903C%20-%20Boxes%20Packing.cpp) | 2026-01-12 |
-| 47 | [1277B - Make Them Odd](https://codeforces.com/problemset/problem/1277/B) | 1200 | Greedy, Number Theory | [cpp](../../Solutions/Codeforces/1277B%20-%20Make%20Them%20Odd.cpp) | 2026-01-09 |
-| 48 | [1472D - Even-Odd Game](https://codeforces.com/problemset/problem/1472/D) | 1200 | Dynamic Programming, Game Theory, Greedy, Sorting | [cpp](../../Solutions/Codeforces/1472D%20-%20Even-Odd%20Game.cpp) | 2026-01-03 |
-| 49 | [1808B - Playing in a Casino](https://codeforces.com/problemset/problem/1808/B) | 1200 | Math, Sorting | [cpp](../../Solutions/Codeforces/1808B%20-%20Playing%20in%20a%20Casino.cpp) | 2026-01-19 |
-| 50 | [4C - Registration System](https://codeforces.com/problemset/problem/4/C) | 1300 | Data Structures, Hashing, Implementation | [cpp](../../Solutions/Codeforces/4C%20-%20Registration%20System.cpp) | 2026-01-11 |
+| 30 | [2278A - Fraction and Six](https://codeforces.com/problemset/problem/2278/A) | 800 | Implementation, Sorting, String | [cpp](../../Solutions/Codeforces/2278A%20-%20Fraction%20and%20Six.cpp) | 2026-12-11 |
+| 31 | [405A - Gravity Flip](https://codeforces.com/problemset/problem/405/A) | 900 | Greedy, Implementation, Sorting | [cpp](../../Solutions/Codeforces/405A%20-%20Gravity%20Flip.cpp) | 2026-01-04 |
+| 32 | [1420A - Cubes Sorting](https://codeforces.com/problemset/problem/1420/A) | 900 | Math, Sorting | [cpp](../../Solutions/Codeforces/1420A%20-%20Cubes%20Sorting.cpp) | 2026-01-04 |
+| 33 | [1475A - Odd Divisor](https://codeforces.com/problemset/problem/1475/A) | 900 | Math, Number Theory | [cpp](../../Solutions/Codeforces/1475A%20-%20Odd%20Divisor.cpp) | 2025-09-11 |
+| 34 | [1617B - GCD Problem](https://codeforces.com/problemset/problem/1617/B) | 900 | Brute Force, Constructive Algorithms, Math, Number Theory | [cpp](../../Solutions/Codeforces/1617B%20-%20GCD%20Problem.cpp) | 2025-12-31 |
+| 35 | [1705B - Mark the Dust Sweeper](https://codeforces.com/problemset/problem/1705/B) | 900 | Constructive Algorithms, Greedy, Implementation | [cpp](../../Solutions/Codeforces/1705B%20-%20Mark%20the%20Dust%20Sweeper.cpp) | 2025-03-25 |
+| 36 | [1714A - Everyone Loves to Sleep](https://codeforces.com/problemset/problem/1714/A) | 900 | Implementation, Math | [cpp](../../Solutions/Codeforces/1714A%20-%20Everyone%20Loves%20to%20Sleep.cpp) | 2024-11-12 |
+| 37 | [2169A - Alice and Bob](https://codeforces.com/problemset/problem/2169/A) | 900 | Greedy, Implementation | [cpp](../../Solutions/Codeforces/2169A%20-%20Alice%20and%20Bob.cpp) | 2026-01-22 |
+| 38 | [2171B - Yuu Koito and Minimum Absolute Sum](https://codeforces.com/problemset/problem/2171/B) | 900 | Math | [cpp](../../Solutions/Codeforces/2171B%20-%20Yuu%20Koito%20and%20Minimum%20Absolute%20Sum.cpp) | 2026-01-22 |
+| 39 | [17A - Noldbach problem](https://codeforces.com/problemset/problem/17/A) | 1000 | Brute Force, Math, Number Theory | [cpp](../../Solutions/Codeforces/17A%20-%20Noldbach%20problem.cpp) | 2025-12-31 |
+| 40 | [118A - String Task](https://codeforces.com/problemset/problem/118/A) | 1000 | Implementation, String | [cpp](../../Solutions/Codeforces/118A%20-%20String%20Task.cpp) | 2026-01-12 |
+| 41 | [122A - Lucky Division](https://codeforces.com/problemset/problem/122/A) | 1000 | Brute Force, Number Theory | [cpp](../../Solutions/Codeforces/122A%20-%20Lucky%20Division.cpp) | 2025-06-04 |
+| 42 | [1174A - Ehab Fails to Be Thanos](https://codeforces.com/problemset/problem/1174/A) | 1000 | Constructive Algorithms, Greedy, Sorting | [cpp](../../Solutions/Codeforces/1174A%20-%20Ehab%20Fails%20to%20Be%20Thanos.cpp) | 2026-01-04 |
+| 43 | [1405B - Array Cancellation](https://codeforces.com/problemset/problem/1405/B) | 1000 | Constructive Algorithms, Implementation | [cpp](../../Solutions/Codeforces/1405B%20-%20Array%20Cancellation.cpp) | 2025-03-25 |
+| 44 | [2184B - Hourglass](https://codeforces.com/problemset/problem/2184/B) | 1100 | Math | [cpp](../../Solutions/Codeforces/2184B%20-%20Hourglass.cpp) | 2026-01-12 |
+| 45 | [637B - Chat Order](https://codeforces.com/problemset/problem/637/B) | 1200 | Binary Search, Constructive Algorithms, Data Structures, Sorting | [cpp](../../Solutions/Codeforces/637B%20-%20Chat%20Order.cpp) | 2026-01-09 |
+| 46 | [660A - Co-prime Array](https://codeforces.com/problemset/problem/660/A) | 1200 | Greedy, Implementation, Math, Number Theory | [cpp](../../Solutions/Codeforces/660A%20-%20Co-prime%20Array.cpp) | 2026-01-01 |
+| 47 | [903C - Boxes Packing](https://codeforces.com/problemset/problem/903/C) | 1200 | Greedy | [cpp](../../Solutions/Codeforces/903C%20-%20Boxes%20Packing.cpp) | 2026-01-12 |
+| 48 | [1277B - Make Them Odd](https://codeforces.com/problemset/problem/1277/B) | 1200 | Greedy, Number Theory | [cpp](../../Solutions/Codeforces/1277B%20-%20Make%20Them%20Odd.cpp) | 2026-01-09 |
+| 49 | [1472D - Even-Odd Game](https://codeforces.com/problemset/problem/1472/D) | 1200 | Dynamic Programming, Game Theory, Greedy, Sorting | [cpp](../../Solutions/Codeforces/1472D%20-%20Even-Odd%20Game.cpp) | 2026-01-03 |
+| 50 | [1808B - Playing in a Casino](https://codeforces.com/problemset/problem/1808/B) | 1200 | Math, Sorting | [cpp](../../Solutions/Codeforces/1808B%20-%20Playing%20in%20a%20Casino.cpp) | 2026-01-19 |
+| 51 | [4C - Registration System](https://codeforces.com/problemset/problem/4/C) | 1300 | Data Structures, Hashing, Implementation | [cpp](../../Solutions/Codeforces/4C%20-%20Registration%20System.cpp) | 2026-01-11 |
